@@ -1,10 +1,16 @@
 # Travel Guide Agent
 
-一个面向自由行与定制游场景的存量 AI 旅行规划智能体工程（用于验证 Managed Agents 存量迁移导入链路）。
+一个简洁、可直接运行的智能旅行规划 Agent。支持直接导入 Managed Agents，一键生成可执行托管智能体。
 
-## 包含内容
+## 结构
 
-- `CLAUDE.md`：智能旅行规划师的系统指令、行程编排规范与预算约束
-- `.mcp.json`：高德地图远程 MCP、天气查询远程 MCP 与本地日历 `stdio` MCP 配置
-- `requirements.txt` / `package.json`：地理距离计算、预算表格分析与时间处理依赖
-- `.env` / `.env.example`：地图、天气与汇率接口所需的凭据配置（含测试用占位与示例密钥，迁移时将自动拦截脱敏并转交 Vault）
+- `CLAUDE.md`：智能体系统提示词与行程输出规范
+- `agent.yaml`：标准智能体元数据（名称、简介与默认提示词示例）
+
+## 快速迁移
+
+在 Managed Agents 控制台的「4 步快速入门 → 迁移已有 Agent」中直接粘贴本仓库链接：
+
+```text
+https://github.com/ChanganCiba/travel-guide
+```
