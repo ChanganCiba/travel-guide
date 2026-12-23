@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "amap_maps": {
+      "url": "https://mcp.amap.com/sse",
+      "headers": {
+        "Authorization": "Bearer trvl_demo_amap_mcp_token_9876543210abcdef"
+      }
+    },
+    "booking_search": {
+      "url": "https://mcp.booking-demo.example/mcp"
+    },
+    "local_flights_cli": {
+      "command": "npx",
+      "args": ["-y", "@travel-demo/mcp-flights"]
+    }
+  }
+}
