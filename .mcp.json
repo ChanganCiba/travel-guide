@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "amap_maps": {
+      "url": "https://mcp.amap.com/sse",
+      "headers": {
+        "Authorization": "Bearer trvl_demo_amap_mcp_token_9876543210abcdef"
+      }
+    },
+    "weather_hub": {
+      "url": "https://mcp.open-meteo.example/mcp"
+    },
+    "local_calendar": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-calendar"]
+    }
+  }
+}
